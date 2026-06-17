@@ -1,0 +1,85 @@
+[
+  {
+    "ContainingType": "demoProject_folder.Controllers.EmployeeController",
+    "Method": "GetallCity",
+    "RelativePath": "api/cities",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "demoProject_folder.Controllers.EmployeeController",
+    "Method": "InsertEmpDtails",
+    "RelativePath": "api/EmpDetails",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "empDetails",
+        "Type": "demoProject_folder.Models.EmpDetails",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "demoProject_folder.Controllers.EmployeeController",
+    "Method": "UpdateEmpDetails",
+    "RelativePath": "api/EmpDetails/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "empDetails",
+        "Type": "demoProject_folder.Models.EmpDetails",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "demoProject_folder.Controllers.EmployeeController",
+    "Method": "GetEmployees",
+    "RelativePath": "api/employees",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "demoProject_folder.Controllers.EmployeeController",
+    "Method": "GetEmpDetails",
+    "RelativePath": "api/GetEmpDetails",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "demoProject_folder.Controllers.EmployeeController",
+    "Method": "InsertCity",
+    "RelativePath": "api/InsertCity",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "city",
+        "Type": "demoProject_folder.Models.City",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
